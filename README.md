@@ -1,0 +1,1 @@
+Репозиторий с практическими заданиями по курсу [Node.js](https://stepik.org/course/100438/syllabus)
